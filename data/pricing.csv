@@ -1,0 +1,21 @@
+provider,plan,price,currency,billing_unit,notes,source_url,verified_on
+prorouter,Free Developer Tier,0,INR,daily allowance,"1,000,000 shared free tokens/day across designated free models (deepseek-v4.1-flash, qwen3.8-27b); resets 00:00 IST; no credit card required.",https://www.prorouter.in/free-ai-router,2026-12-28
+prorouter,Launch offer deepseek-v4.1-flash-1214-free,1,INR,30 days,"Fair-use limits: 60 RPM, 8 concurrent streams; 1M context window.",https://www.prorouter.in/llms-full.txt,2026-12-28
+prorouter,Prepaid wallet,1,INR,pay-as-you-go,"Top-ups from Rs.1 via Razorpay (UPI, RuPay, domestic cards, NetBanking); unused prepaid credits do not expire.",https://www.prorouter.in/pricing,2026-12-28
+openrouter,Free plan,0,USD,-,"Access to 25+ free models and 4 free providers; rate limits apply.",https://openrouter.ai/pricing,2026-12-28
+openrouter,Standard platform fee,5.5,USD,per credit purchase,"Fee charged on credit purchases, not per request; BYOK included up to $25,000/month list-price inference.",https://openrouter.ai/pricing,2026-12-28
+openrouter,Business platform fee,8,USD,per credit purchase,"Fee charged on credit purchases, not per request.",https://openrouter.ai/pricing,2026-12-28
+requesty,Free,0,USD,-,"Free models only; 200 requests/day; no credit card required.",https://www.requesty.ai/pricing,2026-12-28
+requesty,Pay-as-you-go fee,5,USD,on model spend,"No per-seat pricing, no minimum spend; routing, caching and EU data residency included.",https://www.requesty.ai/pricing,2026-12-28
+llm-gateway,Free plan,0,USD,-,"$0 forever; 5% platform fee on credit purchases; non-US card fee may apply.",https://llmgateway.io/pricing,2026-12-28
+llm-gateway,Enterprise,custom,USD,contract,"30-day production pilot; volume discounts; full request/response log storage billed separately.",https://llmgateway.io/pricing,2026-12-28
+vercel-ai-gateway,Token markup,0,USD,per token,"No markup and no platform fee on tokens; free tier with free credits for free-tier models; BYOK zero markup on paid tier.",https://vercel.com/docs/ai-gateway/pricing,2026-12-28
+cloudflare-ai-gateway,All plans,included,USD,plan-based,"AI Gateway is available on all Cloudflare plans, including the free plan; plan limits apply.",https://developers.cloudflare.com/ai-gateway/,2026-12-28
+helicone,Hobby,0,USD,month,"10,000 free requests, 1 GB storage, 1 seat, 1 organization.",https://www.helicone.ai/pricing,2026-12-28
+helicone,Pro,79,USD,month,"Usage-based pricing applies; unlimited seats.",https://www.helicone.ai/pricing,2026-12-28
+helicone,Team,799,USD,month,"Usage-based pricing applies; SOC-2 and HIPAA compliance.",https://www.helicone.ai/pricing,2026-12-28
+litellm,Open-source core,0,USD,self-hosted,"MIT-licensed core; litellm/enterprise/ directory under a commercial license.",https://raw.githubusercontent.com/BerriAI/litellm/main/LICENSE,2026-12-28
+portkey,Open-source gateway,0,USD,self-hosted,"MIT-licensed gateway repository; commercial platform now branded Prisma AIRS AI Gateway.",https://github.com/Portkey-AI/gateway,2026-12-28
+bifrost,Open-source gateway,0,USD,self-hosted,"Apache-2.0; enterprise features available separately.",https://github.com/maximhq/bifrost,2026-12-28
+truefoundry,Enterprise,custom,USD,contract,"Self-serve sandbox available without credit card; production pricing on request.",https://www.truefoundry.com/pricing,2026-12-28
+kong-ai-gateway,Enterprise,custom,USD,contract,"Commercial via Kong Konnect/Enterprise; open-source Kong Gateway core (Apache-2.0).",https://konghq.com/products/kong-ai-gateway,2026-12-28
